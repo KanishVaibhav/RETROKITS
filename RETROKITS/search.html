@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results | Retro Kits</title>
+    <link rel="stylesheet" href="css/search.css">
+</head>
+
+<body class="search-page-body">
+
+    <header id="main-header"></header>
+
+    <main class="products-main">
+        <div class="container product-list-container">
+
+            <section class="high-impact-search-header">
+                <div class="search-title-area">
+                    <h1>SEARCH RESULTS</h1>
+
+                    <div class="search-input-full-wrapper">
+                        <label for="search-input-field" class="search-icon-label">
+                            <span class="search-icon">🔍</span>
+                        </label>
+                        <input type="search" id="search-input-field" placeholder="Search another kit, team, or year..."
+                            value="">
+                        <button id="clear-search-btn" class="clear-search-btn" style="display:none;">&times;</button>
+                    </div>
+                </div>
+
+                <div class="search-secondary-nav">
+
+                    <span class="nav-item active-nav-item">Products</span>
+
+                    <button class="filter-toggle-btn" id="search-filter-toggle-btn">
+                        Refine &darr;
+                    </button>
+
+                </div>
+            </section>
+
+            <div class="results-summary-bar">
+                <p class="kit-count" id="search-kit-count-display">Showing 0 of 0 Kits</p>
+
+                <div class="actions">
+                    <div class="sort-dropdown-container">
+                        <label for="search-sort-by">Sort:</label>
+                        <select id="search-sort-by">
+                            <option value="default">Relevance (Default)</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="price-low">Price: Low to High</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <section class="kit-grid products-grid-novel" id="search-results-grid">
+            </section>
+
+            <div class="no-results-state" id="no-results-message"
+                style="display:none; text-align:center; padding: 50px; border: 1px solid #ddd; background: #f9f9f9;">
+                <h2>No Kits Found for "<span id="no-results-query"></span>"</h2>
+                <p>Try simplifying your search (e.g., just "Milan" instead of "AC Milan 1999").</p>
+                <a href="products.html" class="hero-cta-button" style="margin-top: 20px;">Browse All Kits</a>
+            </div>
+
+            <div class="pagination-section">
+                <a href="#" class="prev-page disabled" id="search-prev-page-btn">&laquo; Previous Page</a>
+                <span class="page-number" id="search-page-status">Page 0 of 0</span>
+                <a href="#" class="next-page disabled" id="search-next-page-btn">Next Page &raquo;</a>
+            </div>
+
+        </div>
+    </main>
+
+    <div class="offcanvas-filter-overlay" id="search-filter-overlay"></div>
+    <aside class="offcanvas-filter" id="search-offcanvas-filter">
+        <h2>Refine Search</h2>
+        <button class="close-filter-btn" id="search-close-filter-btn">&times;</button>
+
+        <form class="filter-form" id="search-product-filter-form">
+
+            <div class="filter-group">
+                <h3>ERA / DECADE</h3>
+                <label><input type="checkbox" name="era" value="80s"> 1980s</label>
+                <label><input type="checkbox" name="era" value="90s"> 1990s</label>
+                <label><input type="checkbox" name="era" value="00s"> 2000s</label>
+                <label><input type="checkbox" name="era" value="WC"> World Cup Special</label>
+            </div>
+
+            <div class="filter-group">
+                <h3>CLUB / COUNTRY</h3>
+                <label><input type="checkbox" name="type" value="club"> Club Kits</label>
+                <label><input type="checkbox" name="type" value="country"> Country Kits</label>
+            </div>
+
+            <button type="submit" class="hero-cta-button apply-filter-btn">APPLY REFINEMENTS</button>
+            <button type="reset" class="secondary-button reset-filter-btn">RESET ALL</button>
+        </form>
+    </aside>
+
+    <footer></footer>
+
+    <script src="/js/search.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', initializeSearchPage);
+    </script>
+</body>
+
+</html>

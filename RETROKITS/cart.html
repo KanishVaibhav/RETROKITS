@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Kits | Shopping Cart</title>
+    <link rel="stylesheet" href="css/cart.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="main-header" id="header-placeholder"></header>
+
+    <section class="page-banner contact-banner">
+        <div class="banner-text">
+            <h2>REVIEW YOUR SELECTION</h2>
+            <h1>YOUR SHOPPING CART</h1>
+        </div>
+    </section>
+
+    <main class="cart-main">
+        <div class="container cart-grid">
+
+            <section class="cart-items-section">
+                <h2 class="section-title-alt">YOUR SELECTIONS (2 ITEMS)</h2>
+
+                <div class="cart-item">
+                    <img src="assets/images/BR94.webp" alt="Brazil 1994 Home Kit" class="item-image">
+                    <div class="item-details">
+                        <h3>Brazil 1994 Home Kit (Ronaldo #9)</h3>
+                        <p class="item-meta">Size: Large (Vintage Fit) | Condition: Excellent</p>
+                        <p class="item-price">₹159.00</p>
+                        <div class="item-actions">
+                            <label for="qty-1">Qty:</label>
+                            <input type="number" id="qty-1" value="1" min="1" class="item-qty">
+                            <button class="remove-btn">Remove</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cart-item">
+                    <img src="assets/images/GR90.jpeg" alt="Germany 1990 Home Kit" class="item-image">
+                    <div class="item-details">
+                        <h3>Germany 1990 Home Kit</h3>
+                        <p class="item-meta">Size: Medium | Condition: Good/Worn</p>
+                        <p class="item-price">₹135.00</p>
+                        <div class="item-actions">
+                            <label for="qty-2">Qty:</label>
+                            <input type="number" id="qty-2" value="1" min="1" class="item-qty">
+                            <button class="remove-btn">Remove</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="continue-shopping">
+                    <a href="product.html">&larr; Continue Shopping</a>
+                </div>
+            </section>
+
+            <section class="cart-summary-section">
+                <h2 class="section-title-alt">ORDER SUMMARY</h2>
+
+                <div class="summary-details">
+                    <p><span>Subtotal:</span> <span>€264.99</span></p>
+                    <p><span>Shipping (Standard):</span> <span>€15.00</span></p>
+                    <p class="tax-info"><span>Estimated VAT/Tax:</span> <span>€0.00</span></p>
+                </div>
+
+                <div class="summary-total">
+                    <h3>ESTIMATED TOTAL</h3>
+                    <h3>€279.99</h3>
+                </div>
+
+                <button class="hero-cta-button checkout-btn">PROCEED TO CHECKOUT</button>
+
+                <div class="security-info">
+                    <p>Secure Checkout: All transactions are 256-bit encrypted and backed by our <a
+                            href="policy.html">Authenticity Guarantee</a>.</p>
+                    <p class="small-print">By clicking checkout, you agree to our <a href="policy.html">Terms &
+                            Conditions</a>. Please review our <a href="faq.html#ordering">Final Sale Policy</a> for
+                        vintage goods.</p>
+                    <p class="payment-icons">
+
+                    </p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <script src="/js/cart.js"></script>
+
+</body>
+
+</html>
